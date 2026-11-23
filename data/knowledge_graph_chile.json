@@ -975129,169 +975129,7 @@
       }
     },
     {
-      "id": "jv-51450",
-      "label": "JuntaVigilancia",
-      "bounded_context": "OUA",
-      "name": "Junta de Vigilancia tiene por objeto principal administrar y distribuir las aguas a que tienen derecho sus miembros en los cauces naturales",
-      "properties": {
-        "fuente_doc": "codigo_de_aguas_chile_ouas.md#sec2"
-      }
-    },
-    {
-      "id": "celador-69290",
-      "label": "Celador",
-      "bounded_context": "Operacion",
-      "name": "sin autorización del Repartidor General",
-      "properties": {
-        "fuente_doc": "codigo_de_aguas_chile_ouas.md#sec2"
-      }
-    },
-    {
-      "id": "canal-59041",
-      "label": "Canal",
-      "bounded_context": "Fisico",
-      "name": "Canal Los Andes",
-      "properties": {
-        "fuente_doc": "estatutos_zona_central.md#sec2"
-      }
-    },
-    {
-      "id": "celador-26299",
-      "label": "Celador",
-      "bounded_context": "Operacion",
-      "name": "de cada canal matriz tiene la obligación de constatar",
-      "properties": {
-        "fuente_doc": "estatutos_zona_central.md#sec2"
-      }
-    },
-    {
-      "id": "jv-8048",
-      "label": "JuntaVigilancia",
-      "bounded_context": "OUA",
-      "name": "Junta de Vigilancia realizan aforos continuos en la estación fluviométrica El Manzano (BNA 05701001-8)",
-      "properties": {
-        "fuente_doc": "estatutos_zona_central.md#sec3"
-      }
-    },
-    {
-      "id": "canal-61490",
-      "label": "Canal",
-      "bounded_context": "Fisico",
-      "name": "Canal San Carlos",
-      "properties": {
-        "fuente_doc": "estatutos_zona_central.md#sec3"
-      }
-    },
-    {
-      "id": "bocatoma-43962",
-      "label": "Bocatoma",
-      "bounded_context": "Fisico",
-      "name": "Bocatoma San Carlos debe ser coordinada",
-      "properties": {
-        "fuente_doc": "estatutos_zona_central.md#sec3"
-      }
-    },
-    {
-      "id": "celador-47915",
-      "label": "Celador",
-      "bounded_context": "Operacion",
-      "name": "Mayor del río",
-      "properties": {
-        "fuente_doc": "estatutos_zona_central.md#sec3"
-      }
-    },
-    {
-      "id": "jv-35605",
-      "label": "JuntaVigilancia",
-      "bounded_context": "OUA",
-      "name": "Junta de Vigilancia del Río Cachapoal (Cuenca DGA 060 - Rapel)",
-      "properties": {
-        "fuente_doc": "estatutos_zona_central.md#sec4"
-      }
-    },
-    {
-      "id": "canal-95338",
-      "label": "Canal",
-      "bounded_context": "Fisico",
-      "name": "Canal Cachapoal y Canal Rancagua",
-      "properties": {
-        "fuente_doc": "estatutos_zona_central.md#sec4"
-      }
-    },
-    {
-      "id": "jv-21631",
-      "label": "JuntaVigilancia",
-      "bounded_context": "OUA",
-      "name": "Junta de Vigilancia del Río Maule y sus Cuencas Tributarias (Cuenca DGA 073)",
-      "properties": {
-        "fuente_doc": "estatutos_zona_sur.md#sec2"
-      }
-    },
-    {
-      "id": "canal-74579",
-      "label": "Canal",
-      "bounded_context": "Fisico",
-      "name": "Canal Maule Norte para riego",
-      "properties": {
-        "fuente_doc": "estatutos_zona_sur.md#sec2"
-      }
-    },
-    {
-      "id": "celador-33507",
-      "label": "Celador",
-      "bounded_context": "Operacion",
-      "name": "General emite órdenes diarias de ajuste de caudal en",
-      "properties": {
-        "fuente_doc": "estatutos_zona_sur.md#sec2"
-      }
-    },
-    {
-      "id": "jv-97474",
-      "label": "JuntaVigilancia",
-      "bounded_context": "OUA",
-      "name": "Junta de Vigilancia de la Cuenca del Río Biobío y Río Laja (Cuenca DGA 083)",
-      "properties": {
-        "fuente_doc": "estatutos_zona_sur.md#sec3"
-      }
-    },
-    {
-      "id": "canal-25715",
-      "label": "Canal",
-      "bounded_context": "Fisico",
-      "name": "Canal Laja Diguillín y Canal Biobío Sur",
-      "properties": {
-        "fuente_doc": "estatutos_zona_sur.md#sec3"
-      }
-    },
-    {
-      "id": "celador-17307",
-      "label": "Celador",
-      "bounded_context": "Operacion",
-      "name": "reporta cualquier anomalía",
-      "properties": {
-        "fuente_doc": "estatutos_zona_sur.md#sec3"
-      }
-    },
-    {
-      "id": "jv-80584",
-      "label": "JuntaVigilancia",
-      "bounded_context": "OUA",
-      "name": "Junta de Vigilancia del Río Cautín (Cuenca DGA 091 - Imperial)",
-      "properties": {
-        "fuente_doc": "estatutos_zona_sur.md#sec4"
-      }
-    },
-    {
-      "id": "canal-59325",
-      "label": "Canal",
-      "bounded_context": "Fisico",
-      "name": "Canal Temuco para riego periurbano y agrícola",
-      "properties": {
-        "fuente_doc": "estatutos_zona_sur.md#sec4"
-      }
-    },
-    {
-      "id": "jv-40838",
+      "id": "jv-54217",
       "label": "JuntaVigilancia",
       "bounded_context": "OUA",
       "name": "Junta de Vigilancia del Río Copiapó y sus Afluentes (Cuenca DGA 030)",
@@ -975300,7 +975138,7 @@
       }
     },
     {
-      "id": "canal-16474",
+      "id": "canal-98288",
       "label": "Canal",
       "bounded_context": "Fisico",
       "name": "Canal San Fernando y Canal Nantoco",
@@ -975309,7 +975147,7 @@
       }
     },
     {
-      "id": "bocatoma-61134",
+      "id": "bocatoma-17219",
       "label": "Bocatoma",
       "bounded_context": "Fisico",
       "name": "Bocatoma Lautaro",
@@ -975318,7 +975156,7 @@
       }
     },
     {
-      "id": "jv-57257",
+      "id": "jv-93434",
       "label": "JuntaVigilancia",
       "bounded_context": "OUA",
       "name": "Junta de Vigilancia de la Cuenca del Río Huasco y sus Afluentes (Cuenca DGA 034)",
@@ -975327,7 +975165,7 @@
       }
     },
     {
-      "id": "canal-16836",
+      "id": "canal-5456",
       "label": "Canal",
       "bounded_context": "Fisico",
       "name": "Canal Bellavista",
@@ -975336,7 +975174,7 @@
       }
     },
     {
-      "id": "jv-6183",
+      "id": "jv-59038",
       "label": "JuntaVigilancia",
       "bounded_context": "OUA",
       "name": "Junta de Vigilancia del Río Elqui y sus Afluentes (Cuenca DGA 043)",
@@ -975345,7 +975183,7 @@
       }
     },
     {
-      "id": "canal-69107",
+      "id": "canal-28124",
       "label": "Canal",
       "bounded_context": "Fisico",
       "name": "Canal Asiento en el Valle",
@@ -975354,12 +975192,174 @@
       }
     },
     {
-      "id": "celador-12695",
+      "id": "celador-34031",
       "label": "Celador",
       "bounded_context": "Operacion",
       "name": "de cada tramo certifica mediante aforo en marco partidor que el canal no reciba más del volumen alícuota programado",
       "properties": {
         "fuente_doc": "estatutos_norte_chico.md#sec4"
+      }
+    },
+    {
+      "id": "canal-15159",
+      "label": "Canal",
+      "bounded_context": "Fisico",
+      "name": "Canal Los Andes",
+      "properties": {
+        "fuente_doc": "estatutos_zona_central.md#sec2"
+      }
+    },
+    {
+      "id": "celador-51294",
+      "label": "Celador",
+      "bounded_context": "Operacion",
+      "name": "de cada canal matriz tiene la obligación de constatar",
+      "properties": {
+        "fuente_doc": "estatutos_zona_central.md#sec2"
+      }
+    },
+    {
+      "id": "jv-70155",
+      "label": "JuntaVigilancia",
+      "bounded_context": "OUA",
+      "name": "Junta de Vigilancia realizan aforos continuos en la estación fluviométrica El Manzano (BNA 05701001-8)",
+      "properties": {
+        "fuente_doc": "estatutos_zona_central.md#sec3"
+      }
+    },
+    {
+      "id": "canal-44566",
+      "label": "Canal",
+      "bounded_context": "Fisico",
+      "name": "Canal San Carlos",
+      "properties": {
+        "fuente_doc": "estatutos_zona_central.md#sec3"
+      }
+    },
+    {
+      "id": "bocatoma-7096",
+      "label": "Bocatoma",
+      "bounded_context": "Fisico",
+      "name": "Bocatoma San Carlos debe ser coordinada",
+      "properties": {
+        "fuente_doc": "estatutos_zona_central.md#sec3"
+      }
+    },
+    {
+      "id": "celador-4892",
+      "label": "Celador",
+      "bounded_context": "Operacion",
+      "name": "Mayor del río",
+      "properties": {
+        "fuente_doc": "estatutos_zona_central.md#sec3"
+      }
+    },
+    {
+      "id": "jv-21284",
+      "label": "JuntaVigilancia",
+      "bounded_context": "OUA",
+      "name": "Junta de Vigilancia del Río Cachapoal (Cuenca DGA 060 - Rapel)",
+      "properties": {
+        "fuente_doc": "estatutos_zona_central.md#sec4"
+      }
+    },
+    {
+      "id": "canal-87731",
+      "label": "Canal",
+      "bounded_context": "Fisico",
+      "name": "Canal Cachapoal y Canal Rancagua",
+      "properties": {
+        "fuente_doc": "estatutos_zona_central.md#sec4"
+      }
+    },
+    {
+      "id": "jv-49958",
+      "label": "JuntaVigilancia",
+      "bounded_context": "OUA",
+      "name": "Junta de Vigilancia del Río Maule y sus Cuencas Tributarias (Cuenca DGA 073)",
+      "properties": {
+        "fuente_doc": "estatutos_zona_sur.md#sec2"
+      }
+    },
+    {
+      "id": "canal-43982",
+      "label": "Canal",
+      "bounded_context": "Fisico",
+      "name": "Canal Maule Norte para riego",
+      "properties": {
+        "fuente_doc": "estatutos_zona_sur.md#sec2"
+      }
+    },
+    {
+      "id": "celador-10800",
+      "label": "Celador",
+      "bounded_context": "Operacion",
+      "name": "General emite órdenes diarias de ajuste de caudal en",
+      "properties": {
+        "fuente_doc": "estatutos_zona_sur.md#sec2"
+      }
+    },
+    {
+      "id": "jv-89925",
+      "label": "JuntaVigilancia",
+      "bounded_context": "OUA",
+      "name": "Junta de Vigilancia de la Cuenca del Río Biobío y Río Laja (Cuenca DGA 083)",
+      "properties": {
+        "fuente_doc": "estatutos_zona_sur.md#sec3"
+      }
+    },
+    {
+      "id": "canal-57455",
+      "label": "Canal",
+      "bounded_context": "Fisico",
+      "name": "Canal Laja Diguillín y Canal Biobío Sur",
+      "properties": {
+        "fuente_doc": "estatutos_zona_sur.md#sec3"
+      }
+    },
+    {
+      "id": "celador-66600",
+      "label": "Celador",
+      "bounded_context": "Operacion",
+      "name": "reporta cualquier anomalía",
+      "properties": {
+        "fuente_doc": "estatutos_zona_sur.md#sec3"
+      }
+    },
+    {
+      "id": "jv-3798",
+      "label": "JuntaVigilancia",
+      "bounded_context": "OUA",
+      "name": "Junta de Vigilancia del Río Cautín (Cuenca DGA 091 - Imperial)",
+      "properties": {
+        "fuente_doc": "estatutos_zona_sur.md#sec4"
+      }
+    },
+    {
+      "id": "canal-32852",
+      "label": "Canal",
+      "bounded_context": "Fisico",
+      "name": "Canal Temuco para riego periurbano y agrícola",
+      "properties": {
+        "fuente_doc": "estatutos_zona_sur.md#sec4"
+      }
+    },
+    {
+      "id": "jv-63063",
+      "label": "JuntaVigilancia",
+      "bounded_context": "OUA",
+      "name": "Junta de Vigilancia tiene por objeto principal administrar y distribuir las aguas a que tienen derecho sus miembros en los cauces naturales",
+      "properties": {
+        "fuente_doc": "codigo_de_aguas_chile_ouas.md#sec2"
+      }
+    },
+    {
+      "id": "celador-33828",
+      "label": "Celador",
+      "bounded_context": "Operacion",
+      "name": "sin autorización del Repartidor General",
+      "properties": {
+        "fuente_doc": "codigo_de_aguas_chile_ouas.md#sec2"
       }
     }
   ],
@@ -1354774,38 +1354774,38 @@
       }
     },
     {
-      "source_id": "jv-8048",
-      "target_id": "bocatoma-43962",
+      "source_id": "jv-54217",
+      "target_id": "bocatoma-17219",
       "relation_type": "REGULA_EXTRACCION_EN",
       "bounded_context": "OUA",
       "properties": {}
     },
     {
-      "source_id": "bocatoma-43962",
-      "target_id": "canal-61490",
+      "source_id": "bocatoma-17219",
+      "target_id": "canal-98288",
       "relation_type": "ALIMENTA_A",
       "bounded_context": "Fisico",
       "properties": {}
     },
     {
-      "source_id": "celador-47915",
-      "target_id": "bocatoma-43962",
+      "source_id": "jv-70155",
+      "target_id": "bocatoma-7096",
+      "relation_type": "REGULA_EXTRACCION_EN",
+      "bounded_context": "OUA",
+      "properties": {}
+    },
+    {
+      "source_id": "bocatoma-7096",
+      "target_id": "canal-44566",
+      "relation_type": "ALIMENTA_A",
+      "bounded_context": "Fisico",
+      "properties": {}
+    },
+    {
+      "source_id": "celador-4892",
+      "target_id": "bocatoma-7096",
       "relation_type": "OPERA_COMPUERTA",
       "bounded_context": "Operacion",
-      "properties": {}
-    },
-    {
-      "source_id": "jv-40838",
-      "target_id": "bocatoma-61134",
-      "relation_type": "REGULA_EXTRACCION_EN",
-      "bounded_context": "OUA",
-      "properties": {}
-    },
-    {
-      "source_id": "bocatoma-61134",
-      "target_id": "canal-16474",
-      "relation_type": "ALIMENTA_A",
-      "bounded_context": "Fisico",
       "properties": {}
     },
     {

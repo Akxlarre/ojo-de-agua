@@ -1,8 +1,8 @@
 {
   "estado": "EXITOSO",
-  "timestamp_inicio": "2026-11-16T15:04:33.415656+00:00",
-  "timestamp_fin": "2026-11-16T15:04:38.575207+00:00",
-  "duracion_segundos": 5.16,
+  "timestamp_inicio": "2026-11-23T17:35:39.954999+00:00",
+  "timestamp_fin": "2026-11-23T17:35:46.397768+00:00",
+  "duracion_segundos": 6.44,
   "decretos_escasez": {
     "vigentes": 5,
     "caducados": 0
@@ -37,7 +37,7 @@
     "DemandaAgricola": 90,
     "PredioRiego": 8,
     "Embalse": 43,
-    "Celador": 6,
-    "Bocatoma": 2
+    "Bocatoma": 2,
+    "Celador": 6
   }
 }
