@@ -1,8 +1,8 @@
 {
   "estado": "EXITOSO",
-  "timestamp_inicio": "2026-12-07T18:41:51.722803+00:00",
-  "timestamp_fin": "2026-12-07T18:41:58.152726+00:00",
-  "duracion_segundos": 6.43,
+  "timestamp_inicio": "2026-12-15T00:50:22.217533+00:00",
+  "timestamp_fin": "2026-12-15T00:50:28.556443+00:00",
+  "duracion_segundos": 6.34,
   "decretos_escasez": {
     "vigentes": 5,
     "caducados": 0
